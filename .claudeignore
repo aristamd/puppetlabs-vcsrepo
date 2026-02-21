@@ -1,0 +1,18 @@
+# Ruby
+vendor/bundle/
+.bundle/
+tmp/
+log/
+coverage/
+*.gem
+.byebug_history
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
